@@ -55,19 +55,21 @@ Expense Tracker is an application designed to help users manage and track their 
    http://localhost:3000
    ```
 
+
 ## Application Screenshots
 
 ### Home Page
 ![Home Page](screenshots/home.png)
 
 ### Budget Page
-![Budget Page](screenshots/budget.png)
+![Budget Page](screenshots/Budget.png)
 
 ### Add Transaction
-![Add Transaction](screenshots/add-transaction.png)
+![Add Transaction](screenshots/Add%20transaction.png)
 
 ### Transactions & Pie Chart
-![Transactions & Pie Chart](screenshots/transactions-analytics.png)
+![Transactions & Pie Chart](screenshots/Transactions%20%26%20Pie%20chart.png)
+
 
 ## Project Status
 
