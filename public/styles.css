@@ -1,0 +1,218 @@
+/* ========== Global ========== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f2f5ff;
+}
+
+/* ========== Top header ========== */
+.gradient-header {
+  background: linear-gradient(to right, #0f9b8e, #6a82fb); /* teal → purple [web:284][web:289] */
+  color: #fff;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ========== Two-column layout ========== */
+.layout {
+  display: flex;
+  align-items: flex-start;
+  padding: 24px 30px;
+  gap: 32px;
+}
+
+/* Left vertical navigation */
+.navlinks {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  min-width: 210px;
+}
+
+.navlinks a {
+  text-decoration: none;
+  color: #165d63;
+  background: #e6f7f8;
+  padding: 9px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  border-left: 3px solid transparent;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.navlinks a:hover,
+.navlinks a:focus {
+  background: #0f9b8e;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+/* Right side */
+.main-area {
+  flex: 1;
+}
+
+/* Large welcome / content card */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 26px 32px;
+  max-width: 820px;
+  box-shadow: 0 14px 30px rgba(15, 59, 104, 0.15); /* soft depth [web:283] */
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  text-align: center;
+  font-size: 24px;
+  color: #22314b;
+}
+
+.card p {
+  margin: 4px 0;
+  color: #3a4a66;
+}
+
+/* Quote text on welcome page */
+#quoteBox {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f4f7ff;
+  border-left: 3px solid #6a82fb;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* ========== Auth pages (login & register) stay same look ========== */
+.auth-body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(to bottom, #fce1f2, #eff5ff);
+}
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 30px 32px;
+  width: 360px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.auth-title {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 24px;
+  color: #1a3b5d;
+}
+
+.auth-card label {
+  display: block;
+  margin-top: 8px;
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: #4b5b73;
+}
+
+.auth-card input,
+.auth-card select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d7e3f0;
+  background: #f4f8ff;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.auth-card input:focus,
+.auth-card select:focus {
+  border-color: #6a82fb;
+  box-shadow: 0 0 0 2px rgba(106, 130, 251, 0.25);
+}
+
+.auth-btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px 0;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(to right, #0f9b8e, #6a82fb);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  opacity: 0.9;
+}
+
+.auth-text {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.auth-text a {
+  color: #1e78d5;
+  text-decoration: none;
+}
+
+/* ========== Tables / forms on inner pages ========== */
+form input,
+form select,
+form button {
+  margin: 4px 4px 8px 0;
+  padding: 4px 6px;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th,
+td {
+  border: 1px solid #e2e6f0;
+  padding: 6px 8px;
+  font-size: 14px;
+}
+
+th {
+  background-color: #edf3ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .navlinks {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}

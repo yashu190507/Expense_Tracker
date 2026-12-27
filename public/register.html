@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="auth-body">
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <h2 class="auth-title">Sign Up</h2>
+
+      <form id="registerForm">
+        <label>Full Name</label>
+        <input type="text" id="regFullName" required>
+
+        <label>Email</label>
+        <input type="email" id="regEmail" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="regPhone" required>
+
+        <label>Date of Birth</label>
+        <input type="date" id="regDob" required>
+
+        <label>Gender</label>
+        <select id="regGender" required>
+          <option value="">Select gender</option>
+          <option>Female</option>
+          <option>Male</option>
+          <option>Other</option>
+        </select>
+
+        <label>Create Password</label>
+        <input type="password" id="regPassword" minlength="6" required>
+
+        <button type="submit" class="auth-btn">Register</button>
+      </form>
+
+      <p class="auth-text">
+        Already have an account?
+        <a href="index.html">Login</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>

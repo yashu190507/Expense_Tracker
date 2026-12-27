@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Transaction</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="auth-body">
+  <div class="auth-wrapper">
+    <div class="auth-card" style="width: 560px;">
+      <h2 class="auth-title">Add Transaction</h2>
+
+      <form id="transaction-form">
+        <label for="txnDate">Date</label>
+        <input type="date" id="txnDate" required>
+
+        <label for="txnDesc">Description</label>
+        <input type="text" id="txnDesc" required>
+
+        <label for="txnCat">Category</label>
+        <select id="txnCat" required>
+          <option value="">Select</option>
+          <option>Rent</option>
+          <option>Food</option>
+          <option>Transport</option>
+          <option>Entertainment</option>
+          <option>Healthcare</option>
+          <option>Shopping</option>
+          <option>Utilities</option>
+          <option>Other</option>
+        </select>
+
+        <label for="txnAmount">Amount (₹)</label>
+        <input type="number" id="txnAmount" min="1" required>
+
+        <button type="submit" class="auth-btn">Add Transaction</button>
+      </form>
+
+      <p class="auth-text" style="margin-top:16px;">
+        <a href="welcome.html">← Back to Home</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>

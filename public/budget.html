@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Budget</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="auth-body">
+  <div class="auth-wrapper">
+    <div class="auth-card" style="width: 520px;">
+      <h2 class="auth-title">Budget</h2>
+
+      <p class="auth-text" style="margin-bottom:14px;">
+        <a href="welcome.html">← Back to Home</a>
+      </p>
+
+      <form id="budget-form">
+        <label for="monthlyIncome">Monthly Income (₹)</label>
+        <input type="number" id="monthlyIncome" min="0">
+
+        <label for="monthlyBudget">Monthly Budget (₹)</label>
+        <input type="number" id="monthlyBudget" min="0">
+
+        <button type="submit" class="auth-btn">Save</button>
+      </form>
+
+      <p id="budgetMessage" style="margin-top:10px; font-size:13px;">
+        Income: ₹0.00 | Budget: ₹0.00 | Spent: ₹0.00 | Remaining: ₹0.00
+      </p>
+    </div>
+  </div>
+</body>
+</html>

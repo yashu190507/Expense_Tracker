@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Transactions & Analytics</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="auth-body">
+  <div class="auth-wrapper">
+    <div class="auth-card" style="width: 780px;">
+      <h2 class="auth-title">Transactions &amp; Pie Chart</h2>
+
+      <p class="auth-text" style="margin-bottom:14px;">
+        <a href="welcome.html">← Back to Home</a>
+      </p>
+
+      <h3 style="margin-top:0;">Previous Transactions</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Description</th>
+            <th>Category</th>
+            <th>Amount (₹)</th>
+            <th>Expense</th>
+          </tr>
+        </thead>
+        <tbody id="recentTxBody">
+          <!-- Filled by script.js -->
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:18px;">Expense Breakdown</h3>
+      <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start;">
+        <canvas id="pieChart" width="260" height="260"
+                style="background:#f4f8ff; border-radius:10px;"></canvas>
+        <ul id="categoryLegend" style="list-style:none; padding-left:0; margin:0;"></ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
