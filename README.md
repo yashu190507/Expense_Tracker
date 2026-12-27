@@ -3,21 +3,23 @@
 
 ## About the Project
 
-Expense Tracker is an application designed to help users manage and track their daily expenses. It allows users to record expenses, monitor spending, and maintain a clear overview of their financial activities.
+Expense Tracker is an application designed to help users manage and track their daily expenses. It allows users to record expenses, monitor spending, manage monthly budgets, and maintain a clear overview of their financial activities.
 
 ## Features
 
 - Add and manage expenses.
 - Track daily expenses.
-- View expense records.
+- View previous transaction records.
+- Manage monthly budgets.
+- Filter transactions by month.
+- View expense breakdown using a pie chart.
 - Organize and monitor spending.
-- Simple and user-friendly interface.
 
 ## Technologies Used
 
-- Frontend: [Your frontend technology]
-- Backend: [Your backend technology]
-- Database: [Your database]
+- Frontend: HTML, CSS, JavaScript
+- Backend: Node.js, Express.js
+- Database: MySQL
 
 ## Installation and Setup
 
@@ -39,11 +41,33 @@ Expense Tracker is an application designed to help users manage and track their 
    npm install
    ```
 
-4. Start the application:
+4. Configure the `.env` file with your MySQL database credentials.
+
+5. Start the application:
 
    ```bash
-   npm run dev
+   node server.js
    ```
+
+6. Open the application in your browser:
+
+   ```text
+   http://localhost:3000
+   ```
+
+## Application Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Budget Page
+![Budget Page](screenshots/budget.png)
+
+### Add Transaction
+![Add Transaction](screenshots/add-transaction.png)
+
+### Transactions & Pie Chart
+![Transactions & Pie Chart](screenshots/transactions-analytics.png)
 
 ## Project Status
 
